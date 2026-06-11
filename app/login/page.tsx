@@ -117,7 +117,7 @@ function LoginScreenContent() {
           {/* Unlock Button */}
           <div className="space-y-4">
             <button
-              onClick={() => signIn("google", { callbackUrl: "/dashboard" })}
+              onClick={() => signIn("google", { callbackUrl: "/" })}
               className="w-full py-3.5 px-5 bg-gradient-to-r from-cyan-500/15 via-purple-500/15 to-pink-500/15 border border-white/10 hover:border-cyan-400/40 rounded-xl font-semibold text-sm text-cyan-200 hover:text-white flex items-center justify-center gap-2 group transition-all duration-300 shadow-[0_0_20px_rgba(0,0,0,0.3)] hover:shadow-[0_0_30px_rgba(0,245,255,0.15)] cursor-pointer"
             >
               <Key size={16} className="text-cyan-400 group-hover:rotate-12 transition-transform" />
